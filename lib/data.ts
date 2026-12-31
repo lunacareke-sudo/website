@@ -2,13 +2,13 @@
 // lib/categories.ts) and are managed in admin.
 
 export const store = {
-  name: "SupplyCo",
-  tagline: "Everyday supplies, delivered.",
-  phone: "+254 700 000 000",
-  email: "hello@supplyco.example",
-  whatsapp: "254700000000",
+  name: "Luna Care KE",
+  tagline: "EYour Comfort.Your Confidence",
+  phone: "+254 711 869 081",
+  email: "lunacareke@gmail.com",
+  whatsapp: "254711869081",
   location: "Nairobi, Kenya",
-  hours: "Mon–Sat, 8am–7pm",
+  hours: "Open 24/7",
   freeDeliveryOver: 5000, // default; zones in lib/delivery.ts can override
 };
 
